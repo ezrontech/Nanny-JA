@@ -22,7 +22,7 @@ const ScrollToTop = () => {
 
 const App = () => {
   return (
-    <Router>
+    <Router basename="/caregiver-ja">
       <AuthProvider>
         <DataProvider>
           <ScrollToTop />
